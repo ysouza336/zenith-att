@@ -1,0 +1,26 @@
+/* BASE */
+@import url("./styles/base/reset.css");
+
+@import url("./styles/base/global.css");
+
+@import url("./styles/base/typography.css");
+
+@import url("./styles/base/variable.css");
+
+/* LAYOUT */
+
+@import url("./styles/components/header.css");
+
+/* PAGES */
+@import url("./styles/pages/casosreais.css");
+
+@import url("./styles/pages/comercializacao.css");
+
+@import url("./styles/pages/faleconosco.css");
+
+@import url("./styles/pages/index.css");
+
+@import url("./styles/pages/publicalvo.css");
+
+@import url("./styles/pages/sobrezenite.css");
+

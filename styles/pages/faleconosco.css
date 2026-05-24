@@ -1,13 +1,9 @@
-:root{
-    --fonte-titulos: 'Poppins', sans-serif, system-ui;
-    --gradiente: linear-gradient(to right, #0B1F3A, #2563EB, #7C3AED);
-}
 
-h1 { position: static; }
+/* h1 { position: static; }
 
-html{overflow-x: hidden;}
+html{overflow-x: hidden;} */
 
-header {
+/* header {
   display: flex;
   border-block-end: 2px solid; 
   height: fit-content;
@@ -16,9 +12,9 @@ header {
   background-image: url(../conteudo/imagens/fundo-video.jpg);
   background-size:cover;
   background-position: center;
-}
+} */
 
-#titulo-nav {opacity: 1;}
+/* #titulo-nav {opacity: 1;} */
 
 .cta-header-fale-conosco{
   margin: 0;
@@ -142,7 +138,3 @@ option { background-color: lightray; }
 .faq h2 { margin-block-end: 1rem; }
 
 .faq .cards { padding: 0; }
-<<<<<<< HEAD
-
-=======
->>>>>>> 2cace08e1a62ff9f0d3e1dc0f12850324e481e53

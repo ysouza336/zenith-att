@@ -1,0 +1,72 @@
+:root {
+  /* Cores principais */
+  --cor-principal1: #0B1F3A;
+  --cor-principal2: #2563EB;
+  --cor-principal3: #3882F6;
+  --cor-principal4: #7C3AED;
+  --cor-principal5: #F8FAFC;
+
+  /* Cores Neutras */
+  --cor-neutra1: #020617;
+  --cor-neutra2: #1E293B;
+  --cor-neutra3: #64748B;
+  --cor-neutra4: #E2E8F0;
+  --cor-neutra5: #FFFFFF;
+  --light: #E2EBF0;
+
+  /*Cores textuais*/
+  --text-light: #6B7280;
+  --text: #111827;
+
+  --primary-dark: #1D4ED8;
+
+  /* Fontes */
+  --fonte-titulos: 'Poppins', sans-serif, system-ui;
+
+  /* Gradiente */
+  --gradiente: linear-gradient(to right, #0B1F3A, #2563EB, #7C3AED);
+
+  /*Espacamentos*/
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+
+  --shadow-sm: 0 4px 12px rgba(0,0,0,.08);
+  --shadow-md: 0 12px 30px rgba(0,0,0,.12);
+
+  --transition: .3s ease;
+
+
+ --primary: #2563EB;
+  
+  --cor-principal5: #F8FAFC;
+
+  --dark: #020617;
+  
+
+  --white: #FFFFFF;
+  
+  
+
+  --border: rgba(255,255,255,.08);
+
+ 
+
+
+
+}
+
+@keyframes sobe_desce{
+  from{transform: translateY(10px);}
+  to{transform: translateY(-10px);}
+}
+
+@keyframes transicao_barra_links {
+  from { transform: scaleX(0.1) ; }
+  to { transform: scaleX(1) ; }
+}
+
+@keyframes esmaecer{
+  from{opacity: 1;}
+  to{opacity:0.7;}
+}
