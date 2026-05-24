@@ -1,20 +1,6 @@
 
-/* h1 { position: static; }
 
-html{overflow-x: hidden;} */
 
-/* header {
-  display: flex;
-  border-block-end: 2px solid; 
-  height: fit-content;
-  max-height: 60vh;
-  border-image: var(--gradiente) 1;
-  background-image: url(../conteudo/imagens/fundo-video.jpg);
-  background-size:cover;
-  background-position: center;
-} */
-
-/* #titulo-nav {opacity: 1;} */
 
 .cta-header-fale-conosco{
   margin: 0;
